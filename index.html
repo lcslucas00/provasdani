@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Interativo de Fisioterapia</title>
+<style>
+    body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 10px; margin: 0; }
+    h1 { text-align: center; font-size: 1.8em; margin-bottom: 20px; }
+    .quiz-container { max-width: 1000px; margin: auto; background: #fff; padding: 15px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+    .question { margin-bottom: 20px; font-size: 1em; }
+    .question p { margin-bottom: 10px; }
+    .options button { display: block; margin: 5px 0; padding: 12px; width: 100%; text-align: left; border: 1px solid #ccc; border-radius: 8px; cursor: pointer; background: #fafafa; font-size: 1em; }
+    .options button.correct { background-color: #d4edda; border-color: #28a745; }
+    .options button.incorrect { background-color: #f8d7da; border-color: #dc3545; }
+    .feedback { margin-top: 10px; font-weight: bold; font-size: 1em; }
+    @media (max-width: 480px) {
+        h1 { font-size: 1.5em; }
+        .options button { font-size: 0.95em; padding: 10px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="quiz-container">
+<h1>Quiz de Fisioterapia</h1>
+
+<!-- Questão 1 -->
+<div class="question">
+    <p><strong>Questão 1:</strong> Na cultura grega, as práticas terapêuticas estavam __________ aos princípios filosóficos que buscavam a harmonia entre corpo e mente. Os gregos também __________ a banhos quentes e frios como formas de tratamento, atribuindo à água propriedades curativas. Esse entendimento __________ não só a medicina ocidental, mas também outras tradições ao redor do mundo, deixando um __________ que atravessou séculos e moldou diferentes formas de cuidado físico. As palavras que completam corretamente essas lacunas são:</p>
+    <div class="options">
+        <button onclick="checkAnswer(this, false)">Cultura, práticas, quentes, formas</button>
+        <button onclick="checkAnswer(this, true)">Alinhadas, recorriam, influenciou, legado</button>
+        <button onclick="checkAnswer(this, false)">Banhos, tratamento, propriedades, tradições</button>
+        <button onclick="checkAnswer(this, false)">Estavam, buscavam, entendimento, diferentes</button>
+    </div>
+    <div class="feedback"></div>
+</div>
+
+<!-- Questão 2 -->
+<div class="question">
+    <p><strong>Questão 2:</strong> Sobre os primórdios da fisioterapia, analise as seguintes assertivas:<br>
+    I – Os primórdios da fisioterapia estão associados a práticas ancestrais que surgiram há milênios. Civilizações em diversas partes do mundo desenvolveram métodos para tratar lesões e doenças por meio de técnicas físicas.<br>
+    II – No que se refere à reabilitação, as primeiras menções ao uso de próteses no Oriente podem ser localizadas entre os séculos V e I a.C.<br>
+    III – Nos tempos antigos, a maior preocupação dos cuidadores era promover a prática da prevenção. Aqueles que possuíam conhecimento sobre métodos naturais aplicavam-nos como formas de tratamento.<br>
+    IV – Em 2.698 a.C., surgem na China as primeiras evidências da aplicação de métodos físicos com fins terapêuticos; práticas como acupuntura e massagem (Tui Na) eram amplamente utilizadas para tratar diversas condições, com textos médicos antigos como o “Huangdi Neijing” detalhando o uso dessas técnicas para promover a saúde e tratar doenças.<br>
+    Assinale a alternativa que reúne as assertivas CORRETAS:</p>
+    <div class="options">
+        <button onclick="checkAnswer(this, false)">Apenas I e II</button>
+        <button onclick="checkAnswer(this, true)">Apenas I e IV</button>
+        <button onclick="checkAnswer(this, false)">Apenas II e III</button>
+        <button onclick="checkAnswer(this, false)">Apenas III e IV</button>
+    </div>
+    <div class="feedback"></div>
+</div>
+
+<!-- Questão 3 -->
+<div class="question">
+    <p><strong>Questão 3:</strong> Sobre os retrocessos nos estudos relacionados ao corpo e à saúde durante a Idade Média, assinale a alternativa INCORRETA:</p>
+    <div class="options">
+        <button onclick="checkAnswer(this, false)">Durante a Idade Média (séculos IV a XV), a Igreja considerava o corpo humano como sagrado, visto como um receptáculo da alma.</button>
+        <button onclick="checkAnswer(this, false)">A consolidação do cristianismo levou ao abandono da cultura voltada para o bem-estar físico.</button>
+        <button onclick="checkAnswer(this, false)">A valorização da fé resultou em uma pausa no avanço dos estudos na área da saúde de maneira geral.</button>
+        <button onclick="checkAnswer(this, true)">A prática de exercícios físicos foi amplamente incentivada como uma forma de preservar o bem-estar físico e espiritual.</button>
+    </div>
+    <div class="feedback"></div>
+</div>
+
+<!-- Questão 4 -->
+<div class="question">
+    <p><strong>Questão 4:</strong> Em relação ao Renascimento e ao desenvolvimento da fisioterapia, marque V para as alternativas verdadeiras e F para as falsas:<br>
+    ( ) O Renascimento (séculos XV e XVI) representou um avanço significativo nas esferas científica e literária.<br>
+    ( ) A implementação de técnicas físicas para curar e restaurar as funções corporais foi abandonada ao longo de milênios.<br>
+    ( ) Nesse período, houve uma recuperação de investigações que iam além do tratamento de enfermidades, englobando também a conservação da saúde de indivíduos sem doenças.<br>
+    ( ) A prática clínica foi rígida, sem adaptação às demandas sociais para resolver questões relacionadas ao movimento e à funcionalidade.<br>
+    A sequência CORRETA é:</p>
+    <div class="options">
+        <button onclick="checkAnswer(this, true)">V, F, V, F</button>
+        <button onclick="checkAnswer(this, false)">F, V, F, V</button>
+        <button onclick="checkAnswer(this, false)">V, V, F, F</button>
+        <button onclick="checkAnswer(this, false)">F, F, V, V</button>
+    </div>
+    <div class="feedback"></div>
+</div>
+
+<!-- Questão 5 -->
+<div class="question">
+    <p><strong>Questão 5:</strong> De acordo com a evolução da fisioterapia na década de 1990, marque a opção CORRETA:</p>
+    <div class="options">
+        <button onclick="checkAnswer(this, false)">
+        Opção 1: A fisioterapia evoluiu em termos de reconhecimento profissional e expandiu suas especializações e áreas de atuação. No entanto, essa expansão ocorreu predominantemente no nível primário de atenção e sob uma lógica pública de assistência, influenciada e incentivada pelo aumento do número de cursos.
+        </button>
+        <button onclick="checkAnswer(this, true)">
+        Opção 2: Silva e Da Ros (2007) destacam a compreensão limitada, por parte de profissionais e estudantes, das possibilidades de atuação do fisioterapeuta na atenção básica.
+        </button>
+        <button onclick="checkAnswer(this, false)">
+        Opção 3: De acordo com Meyer, Costa e Gico (2006), a estrutura, a metodologia de ensino e a organização curricular dos cursos de fisioterapia estão alinhadas às demandas sociais e às políticas públicas de saúde.
+        </button>
+        <button onclick="checkAnswer(this, false)">
+        Opção 4: A própria origem da Fisioterapia está ligada à necessidade de tratar as doenças dos indivíduos, com foco em ações preventivas, influenciada pelo modelo flexneriano que prioriza a transmissão do conhecimento técnico.
+        </button>
+    </div>
+    <div class="feedback"></div>
+</div>
+
+</div>
+
+<script>
+function checkAnswer(button, correct) {
+    const feedback = button.parentElement.nextElementSibling;
+    if(correct) {
+        button.classList.add('correct');
+        feedback.textContent = "✅ Resposta correta!";
+        feedback.style.color = "#28a745";
+    } else {
+        button.classList.add('incorrect');
+        feedback.textContent = "❌ Resposta incorreta. Tente novamente!";
+        feedback.style.color = "#dc3545";
+    }
+    const buttons = button.parentElement.querySelectorAll('button');
+    buttons.forEach(btn => btn.disabled = true);
+}
+</script>
+
+</body>
+</html>
